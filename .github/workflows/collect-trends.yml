@@ -1,0 +1,50 @@
+name: Collect Google Trends
+
+# 하루 한 번 Google Trends를 수집해 src/data/trends-snapshot.ts 를 갱신한다.
+# 사이트는 저장본만 읽으므로 방문할 때마다 Google을 부르지 않는다(요청 제한 429 방지).
+# 변경이 있으면 커밋 → Vercel(Git 연결)이 자동으로 다시 배포한다.
+on:
+  schedule:
+    - cron: "43 22 * * *"  # 매일 07:43 KST (22:43 UTC)
+  workflow_dispatch: {}     # Actions 탭에서 수동 실행
+  push:                     # 수집 코드·워크플로를 고치면 바로 한 번 실행해 확인
+    branches: [main]
+    paths:
+      - scripts/collect-trends.mjs
+      - src/lib/api/google-trends.ts
+      - .github/workflows/collect-trends.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-trends
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - run: npm ci
+
+      - name: Collect Google Trends
+        run: node scripts/collect-trends.mjs
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- src/data/trends-snapshot.ts; then
+            echo "변경 없음"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/trends-snapshot.ts
+          git commit -m "Update Google Trends snapshot ($(date -u +'%Y-%m-%d %H:%M') UTC)"
+          git push

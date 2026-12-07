@@ -1,5 +1,6 @@
 import { Country, Category, TrendData, KEYWORDS, KeywordTrend } from '@/types';
 import { fetchInterest, summarizeInterest } from './google-trends';
+import { TRENDS_SNAPSHOT } from '@/data/trends-snapshot';
 
 export const SEARCH_TERMS: Record<Country, Record<Category, string[]>> = {
   KR: KEYWORDS,
@@ -21,12 +22,19 @@ export interface TrendsSnapshot {
   fetchedAt: string;
   lastDate?: string;
   error?: string;
+  // 가장 최근 수집 시도가 실패해 이전 성공본을 보여 주는 경우의 기록
+  lastAttempt?: { at: string; error: string };
   timeline: TrendData[];
   keywords: KeywordTrend[];
 }
-const snapshots = new Map<Country, { expires: number; value: Promise<TrendsSnapshot> }>();
+export interface StoredTrends {
+  generatedAt: string | null;
+  countries: Partial<Record<Country, TrendsSnapshot>>;
+}
 
-async function loadSnapshot(country: Country): Promise<TrendsSnapshot> {
+// Google Trends를 직접 호출해 한 국가의 스냅샷을 만든다.
+// 웹 요청마다 부르면 서버 IP가 요청 제한(429)에 걸리므로, scripts/collect-trends.mjs가 하루 한 번만 호출한다.
+export async function collectSnapshot(country: Country): Promise<TrendsSnapshot> {
   try {
     const categoryPoints = await fetchInterest(country, CATEGORY_TERMS[country]);
     const keywords: KeywordTrend[] = [];
@@ -54,13 +62,24 @@ async function loadSnapshot(country: Country): Promise<TrendsSnapshot> {
   }
 }
 
-export function getTrendsSnapshot(country: Country): Promise<TrendsSnapshot> {
-  const cached = snapshots.get(country);
-  if (cached && cached.expires > Date.now()) return cached.value;
-  const entry = { expires: Infinity, value: loadSnapshot(country) };
-  snapshots.set(country, entry);
-  void entry.value.then(result => { entry.expires = Date.now() + (result.status === 'connected' ? 60 * 60_000 : 5 * 60_000); });
-  return entry.value;
+// 이번 수집이 실패하면 이전 성공본을 유지하고 실패 기록만 남긴다.
+export function mergeSnapshot(previous: TrendsSnapshot | undefined, fresh: TrendsSnapshot): TrendsSnapshot {
+  if (fresh.status === 'connected') return fresh;
+  if (previous?.status === 'connected') {
+    return { ...previous, lastAttempt: { at: fresh.fetchedAt, error: fresh.error ?? '수집 실패' } };
+  }
+  return fresh;
+}
+
+// 사이트는 Google을 직접 부르지 않고, 하루 한 번 수집해 저장한 스냅샷만 읽는다.
+export function getStoredSnapshot(country: Country, stored: StoredTrends = TRENDS_SNAPSHOT): TrendsSnapshot {
+  return stored.countries[country] ?? {
+    country, status: 'unavailable', fetchedAt: stored.generatedAt ?? '',
+    error: '아직 수집된 데이터가 없습니다', timeline: [], keywords: [],
+  };
+}
+export async function getTrendsSnapshot(country: Country): Promise<TrendsSnapshot> {
+  return getStoredSnapshot(country);
 }
 export async function getTrendsData(country: Country, days = 30): Promise<TrendData[]> {
   return (await getTrendsSnapshot(country)).timeline.slice(-days);
