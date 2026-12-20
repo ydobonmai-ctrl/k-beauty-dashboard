@@ -2,251 +2,251 @@
 import type { StoredTrends } from '@/lib/api/trends';
 
 export const TRENDS_SNAPSHOT: StoredTrends = {
-  "generatedAt": "2026-12-19T01:41:08.405Z",
+  "generatedAt": "2026-12-20T01:26:28.326Z",
   "countries": {
     "KR": {
       "country": "KR",
       "status": "connected",
-      "fetchedAt": "2026-12-19T01:41:02.560Z",
-      "lastDate": "2026-12-18",
+      "fetchedAt": "2026-12-20T01:26:23.691Z",
+      "lastDate": "2026-12-19",
       "keywords": [
         {
           "country": "KR",
           "category": "스킨케어",
           "keyword": "클렌징 밤",
-          "score": 71,
-          "growth": -6.7,
+          "score": 64,
+          "growth": -8.7,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "스킨케어",
           "keyword": "자외선 차단제",
-          "score": 14,
-          "growth": -65,
+          "score": 24,
+          "growth": -33.3,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "스킨케어",
           "keyword": "수분 크림",
-          "score": 56,
-          "growth": 6.8,
+          "score": 50,
+          "growth": 9.1,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "스킨케어",
           "keyword": "진정 크림",
-          "score": 70,
-          "growth": 22.5,
+          "score": 52,
+          "growth": 19.2,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "스킨케어",
           "keyword": "피부 장벽",
-          "score": 21,
-          "growth": 27.2,
+          "score": 74,
+          "growth": 4.4,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "스킨케어",
           "keyword": "PDRN 세럼",
-          "score": 49,
-          "growth": -9.5,
+          "score": 53,
+          "growth": 20,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "메이크업",
           "keyword": "립글로스",
-          "score": 67,
-          "growth": -0.6,
+          "score": 66,
+          "growth": -12.5,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "메이크업",
           "keyword": "립틴트",
-          "score": 55,
-          "growth": -16.4,
+          "score": 71,
+          "growth": 33,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "메이크업",
           "keyword": "쿠션 파운데이션",
-          "score": 50,
-          "growth": -35.5,
+          "score": 49,
+          "growth": -29.5,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "메이크업",
           "keyword": "블러셔",
-          "score": 62,
-          "growth": 3.3,
+          "score": 61,
+          "growth": 6.8,
           "growthAvailable": true
         },
         {
           "country": "KR",
           "category": "메이크업",
           "keyword": "컬러 밤",
-          "score": 0,
-          "growth": -100,
+          "score": 14,
+          "growth": 33.3,
           "growthAvailable": true
         }
       ],
       "timeline": [
         {
-          "date": "2026-11-19",
-          "skincare": 0,
-          "makeup": 47
-        },
-        {
           "date": "2026-11-20",
           "skincare": 0,
-          "makeup": 67
+          "makeup": 62
         },
         {
           "date": "2026-11-21",
           "skincare": 0,
-          "makeup": 81
+          "makeup": 55
         },
         {
           "date": "2026-11-22",
           "skincare": 0,
-          "makeup": 54
+          "makeup": 55
         },
         {
           "date": "2026-11-23",
-          "skincare": 0,
-          "makeup": 56
+          "skincare": 22,
+          "makeup": 48
         },
         {
           "date": "2026-11-24",
           "skincare": 0,
-          "makeup": 65
+          "makeup": 62
         },
         {
           "date": "2026-11-25",
           "skincare": 0,
-          "makeup": 58
+          "makeup": 50
         },
         {
           "date": "2026-11-26",
-          "skincare": 22,
-          "makeup": 71
+          "skincare": 0,
+          "makeup": 62
         },
         {
           "date": "2026-11-27",
           "skincare": 0,
-          "makeup": 91
+          "makeup": 81
         },
         {
           "date": "2026-11-28",
           "skincare": 0,
-          "makeup": 100
+          "makeup": 86
         },
         {
           "date": "2026-11-29",
           "skincare": 0,
-          "makeup": 77
+          "makeup": 67
         },
         {
           "date": "2026-11-30",
-          "skincare": 23,
-          "makeup": 92
+          "skincare": 0,
+          "makeup": 77
         },
         {
           "date": "2026-12-01",
           "skincare": 0,
-          "makeup": 80
+          "makeup": 69
         },
         {
           "date": "2026-12-02",
           "skincare": 0,
-          "makeup": 60
+          "makeup": 59
         },
         {
           "date": "2026-12-03",
           "skincare": 0,
-          "makeup": 76
+          "makeup": 63
         },
         {
           "date": "2026-12-04",
           "skincare": 0,
-          "makeup": 72
+          "makeup": 56
         },
         {
           "date": "2026-12-05",
-          "skincare": 17,
+          "skincare": 0,
           "makeup": 100
         },
         {
           "date": "2026-12-06",
-          "skincare": 15,
-          "makeup": 82
-        },
-        {
-          "date": "2026-12-07",
           "skincare": 14,
-          "makeup": 73
-        },
-        {
-          "date": "2026-12-08",
-          "skincare": 16,
           "makeup": 72
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-07",
           "skincare": 13,
-          "makeup": 71
+          "makeup": 63
+        },
+        {
+          "date": "2026-12-08",
+          "skincare": 14,
+          "makeup": 63
+        },
+        {
+          "date": "2026-12-09",
+          "skincare": 11,
+          "makeup": 62
         },
         {
           "date": "2026-12-10",
-          "skincare": 14,
-          "makeup": 71
+          "skincare": 12,
+          "makeup": 62
         },
         {
           "date": "2026-12-11",
-          "skincare": 15,
-          "makeup": 81
-        },
-        {
-          "date": "2026-12-12",
-          "skincare": 13,
-          "makeup": 82
-        },
-        {
-          "date": "2026-12-13",
-          "skincare": 14,
-          "makeup": 81
-        },
-        {
-          "date": "2026-12-14",
-          "skincare": 13,
-          "makeup": 70
-        },
-        {
-          "date": "2026-12-15",
-          "skincare": 16,
-          "makeup": 70
-        },
-        {
-          "date": "2026-12-16",
-          "skincare": 11,
-          "makeup": 69
-        },
-        {
-          "date": "2026-12-17",
-          "skincare": 15,
+          "skincare": 12,
           "makeup": 71
         },
         {
+          "date": "2026-12-12",
+          "skincare": 11,
+          "makeup": 70
+        },
+        {
+          "date": "2026-12-13",
+          "skincare": 13,
+          "makeup": 72
+        },
+        {
+          "date": "2026-12-14",
+          "skincare": 11,
+          "makeup": 62
+        },
+        {
+          "date": "2026-12-15",
+          "skincare": 14,
+          "makeup": 61
+        },
+        {
+          "date": "2026-12-16",
+          "skincare": 10,
+          "makeup": 60
+        },
+        {
+          "date": "2026-12-17",
+          "skincare": 13,
+          "makeup": 63
+        },
+        {
           "date": "2026-12-18",
+          "skincare": 13,
+          "makeup": 71
+        },
+        {
+          "date": "2026-12-19",
           "skincare": 14,
           "makeup": 76
         }
@@ -255,8 +255,8 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
     "US": {
       "country": "US",
       "status": "connected",
-      "fetchedAt": "2026-12-19T01:41:05.372Z",
-      "lastDate": "2026-12-18",
+      "fetchedAt": "2026-12-20T01:26:26.033Z",
+      "lastDate": "2026-12-19",
       "keywords": [
         {
           "country": "US",
@@ -271,7 +271,7 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
           "category": "스킨케어",
           "keyword": "자외선 차단제",
           "score": 72,
-          "growth": 2.9,
+          "growth": 0.3,
           "growthAvailable": true
         },
         {
@@ -279,92 +279,79 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
           "category": "스킨케어",
           "keyword": "수분 크림",
           "score": 77,
-          "growth": 8.5,
+          "growth": 8.2,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "스킨케어",
           "keyword": "진정 크림",
-          "score": 51,
-          "growth": 3,
+          "score": 56,
+          "growth": 5.6,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "스킨케어",
           "keyword": "피부 장벽",
-          "score": 71,
-          "growth": 3.7,
+          "score": 75,
+          "growth": 5.4,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "스킨케어",
           "keyword": "PDRN 세럼",
-          "score": 57,
-          "growth": 12.3,
+          "score": 60,
+          "growth": 16.8,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "메이크업",
           "keyword": "립글로스",
-          "score": 89,
-          "growth": 20.9,
+          "score": 87,
+          "growth": 14.4,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "메이크업",
           "keyword": "립틴트",
-          "score": 59,
-          "growth": 4.2,
+          "score": 58,
+          "growth": 4.3,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "메이크업",
           "keyword": "쿠션 파운데이션",
-          "score": 60,
+          "score": 57,
           "growth": 0,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "메이크업",
-          "keyword": "글래스 립",
-          "score": 0,
-          "growth": 0,
-          "growthAvailable": false
-        },
-        {
-          "country": "US",
-          "category": "메이크업",
           "keyword": "블러셔",
-          "score": 73,
-          "growth": 7.4,
+          "score": 71,
+          "growth": 6.8,
           "growthAvailable": true
         },
         {
           "country": "US",
           "category": "메이크업",
           "keyword": "컬러 밤",
-          "score": 57,
-          "growth": 14.3,
+          "score": 50,
+          "growth": 0,
           "growthAvailable": true
         }
       ],
       "timeline": [
         {
-          "date": "2026-11-19",
-          "skincare": 28,
-          "makeup": 71
-        },
-        {
           "date": "2026-11-20",
-          "skincare": 29,
-          "makeup": 73
+          "skincare": 28,
+          "makeup": 69
         },
         {
           "date": "2026-11-21",
@@ -379,37 +366,37 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         {
           "date": "2026-11-23",
           "skincare": 30,
-          "makeup": 75
+          "makeup": 71
         },
         {
           "date": "2026-11-24",
           "skincare": 29,
-          "makeup": 80
+          "makeup": 76
         },
         {
           "date": "2026-11-25",
+          "skincare": 27,
+          "makeup": 74
+        },
+        {
+          "date": "2026-11-26",
           "skincare": 28,
           "makeup": 76
         },
         {
-          "date": "2026-11-26",
-          "skincare": 29,
-          "makeup": 77
-        },
-        {
           "date": "2026-11-27",
-          "skincare": 39,
+          "skincare": 38,
           "makeup": 100
         },
         {
           "date": "2026-11-28",
           "skincare": 38,
-          "makeup": 100
+          "makeup": 98
         },
         {
           "date": "2026-11-29",
-          "skincare": 35,
-          "makeup": 95
+          "skincare": 36,
+          "makeup": 93
         },
         {
           "date": "2026-11-30",
@@ -418,8 +405,8 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         },
         {
           "date": "2026-12-01",
-          "skincare": 31,
-          "makeup": 79
+          "skincare": 29,
+          "makeup": 74
         },
         {
           "date": "2026-12-02",
@@ -428,38 +415,38 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         },
         {
           "date": "2026-12-03",
-          "skincare": 25,
-          "makeup": 67
+          "skincare": 24,
+          "makeup": 70
         },
         {
           "date": "2026-12-04",
           "skincare": 24,
-          "makeup": 76
+          "makeup": 73
         },
         {
           "date": "2026-12-05",
-          "skincare": 27,
-          "makeup": 87
+          "skincare": 26,
+          "makeup": 89
         },
         {
           "date": "2026-12-06",
           "skincare": 26,
-          "makeup": 88
+          "makeup": 85
         },
         {
           "date": "2026-12-07",
-          "skincare": 24,
-          "makeup": 75
-        },
-        {
-          "date": "2026-12-08",
           "skincare": 25,
           "makeup": 77
         },
         {
+          "date": "2026-12-08",
+          "skincare": 25,
+          "makeup": 76
+        },
+        {
           "date": "2026-12-09",
           "skincare": 24,
-          "makeup": 73
+          "makeup": 74
         },
         {
           "date": "2026-12-10",
@@ -469,81 +456,86 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         {
           "date": "2026-12-11",
           "skincare": 24,
-          "makeup": 76
+          "makeup": 78
         },
         {
           "date": "2026-12-12",
-          "skincare": 27,
-          "makeup": 92
+          "skincare": 26,
+          "makeup": 93
         },
         {
           "date": "2026-12-13",
-          "skincare": 27,
-          "makeup": 90
+          "skincare": 26,
+          "makeup": 84
         },
         {
           "date": "2026-12-14",
-          "skincare": 27,
-          "makeup": 77
+          "skincare": 26,
+          "makeup": 74
         },
         {
           "date": "2026-12-15",
-          "skincare": 28,
+          "skincare": 26,
           "makeup": 72
         },
         {
           "date": "2026-12-16",
-          "skincare": 26,
-          "makeup": 81
+          "skincare": 27,
+          "makeup": 78
         },
         {
           "date": "2026-12-17",
-          "skincare": 28,
+          "skincare": 27,
           "makeup": 77
         },
         {
           "date": "2026-12-18",
           "skincare": 28,
-          "makeup": 80
+          "makeup": 76
+        },
+        {
+          "date": "2026-12-19",
+          "skincare": 29,
+          "makeup": 83
         }
       ]
     },
     "JP": {
       "country": "JP",
       "status": "connected",
-      "fetchedAt": "2026-12-19T01:41:08.405Z",
-      "lastDate": "2026-12-18",
+      "fetchedAt": "2026-12-20T01:26:28.325Z",
+      "lastDate": "2026-12-19",
       "keywords": [
         {
           "country": "JP",
           "category": "스킨케어",
           "keyword": "클렌징 밤",
-          "score": 52,
-          "growth": -5,
+          "score": 51,
+          "growth": -3.8,
           "growthAvailable": true
         },
         {
           "country": "JP",
           "category": "스킨케어",
           "keyword": "자외선 차단제",
-          "score": 64,
-          "growth": -6.1,
+          "score": 63,
+          "growth": -2.9,
           "growthAvailable": true
         },
         {
           "country": "JP",
           "category": "스킨케어",
           "keyword": "수분 크림",
-          "score": 45,
-          "growth": -3.7,
+          "score": 47,
+          "growth": 0.5,
           "growthAvailable": true
         },
         {
           "country": "JP",
           "category": "스킨케어",
           "keyword": "진정 크림",
-          "score": 11,
-          "growth": -75,
+          "score": 39,
+          "growth": -21.4,
           "growthAvailable": true
         },
         {
@@ -551,15 +543,15 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
           "category": "스킨케어",
           "keyword": "피부 장벽",
           "score": 38,
-          "growth": 0.7,
+          "growth": 0.8,
           "growthAvailable": true
         },
         {
           "country": "JP",
           "category": "스킨케어",
           "keyword": "PDRN 세럼",
-          "score": 33,
-          "growth": -15,
+          "score": 32,
+          "growth": -12.8,
           "growthAvailable": true
         },
         {
@@ -567,7 +559,7 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
           "category": "메이크업",
           "keyword": "립글로스",
           "score": 74,
-          "growth": 7.6,
+          "growth": 8.9,
           "growthAvailable": true
         },
         {
@@ -575,7 +567,7 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
           "category": "메이크업",
           "keyword": "립틴트",
           "score": 45,
-          "growth": -8.6,
+          "growth": -7.1,
           "growthAvailable": true
         },
         {
@@ -583,14 +575,14 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
           "category": "메이크업",
           "keyword": "쿠션 파운데이션",
           "score": 52,
-          "growth": -5.5,
+          "growth": -2.9,
           "growthAvailable": true
         },
         {
           "country": "JP",
           "category": "메이크업",
           "keyword": "글래스 립",
-          "score": 33,
+          "score": 25,
           "growth": 0,
           "growthAvailable": true
         },
@@ -598,36 +590,31 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
           "country": "JP",
           "category": "메이크업",
           "keyword": "블러셔",
-          "score": 78,
-          "growth": 3.2,
+          "score": 80,
+          "growth": 6.7,
           "growthAvailable": true
         }
       ],
       "timeline": [
         {
-          "date": "2026-11-19",
-          "skincare": 79,
-          "makeup": 17
-        },
-        {
           "date": "2026-11-20",
           "skincare": 87,
-          "makeup": 15
+          "makeup": 18
         },
         {
           "date": "2026-11-21",
           "skincare": 89,
-          "makeup": 19
+          "makeup": 17
         },
         {
           "date": "2026-11-22",
-          "skincare": 96,
-          "makeup": 17
+          "skincare": 94,
+          "makeup": 18
         },
         {
           "date": "2026-11-23",
           "skincare": 100,
-          "makeup": 15
+          "makeup": 14
         },
         {
           "date": "2026-11-24",
@@ -636,23 +623,23 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         },
         {
           "date": "2026-11-25",
-          "skincare": 85,
+          "skincare": 86,
           "makeup": 18
         },
         {
           "date": "2026-11-26",
-          "skincare": 82,
+          "skincare": 80,
           "makeup": 18
         },
         {
           "date": "2026-11-27",
-          "skincare": 74,
-          "makeup": 17
+          "skincare": 78,
+          "makeup": 18
         },
         {
           "date": "2026-11-28",
-          "skincare": 94,
-          "makeup": 19
+          "skincare": 93,
+          "makeup": 18
         },
         {
           "date": "2026-11-29",
@@ -661,18 +648,18 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         },
         {
           "date": "2026-11-30",
-          "skincare": 81,
+          "skincare": 79,
           "makeup": 36
         },
         {
           "date": "2026-12-01",
           "skincare": 85,
-          "makeup": 27
+          "makeup": 26
         },
         {
           "date": "2026-12-02",
-          "skincare": 89,
-          "makeup": 28
+          "skincare": 91,
+          "makeup": 27
         },
         {
           "date": "2026-12-03",
@@ -681,13 +668,13 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         },
         {
           "date": "2026-12-04",
-          "skincare": 82,
-          "makeup": 30
+          "skincare": 81,
+          "makeup": 26
         },
         {
           "date": "2026-12-05",
           "skincare": 85,
-          "makeup": 29
+          "makeup": 30
         },
         {
           "date": "2026-12-06",
@@ -696,47 +683,47 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         },
         {
           "date": "2026-12-07",
-          "skincare": 70,
-          "makeup": 19
-        },
-        {
-          "date": "2026-12-08",
-          "skincare": 75,
-          "makeup": 19
-        },
-        {
-          "date": "2026-12-09",
-          "skincare": 69,
-          "makeup": 21
-        },
-        {
-          "date": "2026-12-10",
           "skincare": 72,
           "makeup": 20
         },
         {
+          "date": "2026-12-08",
+          "skincare": 74,
+          "makeup": 19
+        },
+        {
+          "date": "2026-12-09",
+          "skincare": 70,
+          "makeup": 21
+        },
+        {
+          "date": "2026-12-10",
+          "skincare": 74,
+          "makeup": 20
+        },
+        {
           "date": "2026-12-11",
-          "skincare": 69,
+          "skincare": 70,
           "makeup": 20
         },
         {
           "date": "2026-12-12",
-          "skincare": 77,
-          "makeup": 23
-        },
-        {
-          "date": "2026-12-13",
           "skincare": 80,
           "makeup": 23
         },
         {
+          "date": "2026-12-13",
+          "skincare": 82,
+          "makeup": 23
+        },
+        {
           "date": "2026-12-14",
-          "skincare": 71,
+          "skincare": 68,
           "makeup": 20
         },
         {
           "date": "2026-12-15",
-          "skincare": 71,
+          "skincare": 72,
           "makeup": 20
         },
         {
@@ -746,13 +733,18 @@ export const TRENDS_SNAPSHOT: StoredTrends = {
         },
         {
           "date": "2026-12-17",
-          "skincare": 74,
+          "skincare": 75,
           "makeup": 18
         },
         {
           "date": "2026-12-18",
-          "skincare": 69,
+          "skincare": 68,
           "makeup": 20
+        },
+        {
+          "date": "2026-12-19",
+          "skincare": 78,
+          "makeup": 22
         }
       ]
     }
